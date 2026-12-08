@@ -9,6 +9,7 @@ Este projeto foi criado exclusivamente para fins de estudo, com o objetivo de pr
 A proposta não é substituir o uso de frameworks (que continuam sendo a melhor escolha para o desenvolvimento de aplicações em PHP) nem o autoload do Composer, mas sim entender como esses mecanismos funcionam por baixo dos panos.
 
 Alguns arquivos principais do projeto, como o Core/Router.php, contam com comentários explicativos para facilitar o entendimento.
+
 ---
 
 ## Tecnologias Utilizadas
