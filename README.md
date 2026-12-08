@@ -36,7 +36,7 @@ mvc-base/
 │   │   └── Pessoa.php
 │   └── Views/
 │   │   └── template.php
-│   │    └── template.php
+│   │   └── index.php
 ├── Core/
 │   ├── Core.php
 │   ├── Controller.php
