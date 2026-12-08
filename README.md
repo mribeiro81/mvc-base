@@ -16,8 +16,8 @@ Alguns arquivos principais do projeto, como o Core/Router.php, contam com coment
 
 - **PHP 8+** (sem frameworks externos)
 - **Apache (`mod_rewrite`)** para URLs amigáveis
-- **HTML5 & CSS3** (com variáveis CSS customizadas)
-- **Bootstrap 5** para layout e componentes de interface
+- **HTML5 & CSS3** 
+- **Bootstrap 5** via CDN
 
 ---
 
