@@ -1,0 +1,22 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /mvc-base/
+
+    # Se o pedido já for para /public e existir o arquivo/pasta, deixa passar
+    RewriteCond %{REQUEST_URI} ^/mvc-base/public/
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Se existir um arquivo ou pasta equivalente dentro de public/, serve diretamente
+    RewriteCond %{DOCUMENT_ROOT}/mvc-base/public/$1 -f [OR]
+    RewriteCond %{DOCUMENT_ROOT}/mvc-base/public/$1 -d
+    RewriteRule ^(.+)$ public/$1 [L]
+
+    # Evita loop caso já esteja indo para public/index.php
+    RewriteCond %{REQUEST_URI} !^/mvc-base/public/index\.php$
+
+    # Envia qualquer outra rota para public/index.php?pag=$1
+    RewriteRule ^(.+)$ public/index.php?pag=$1 [QSA,L]
+    RewriteRule ^$ public/index.php [QSA,L]
+</IfModule>
