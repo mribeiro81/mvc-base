@@ -2,7 +2,7 @@
 
 Estrutura MVC base em PHP puro com autoload próprio, sem uso de frameworks nem Composer, desenvolvida com foco em estudo, organização de código e boas práticas de arquitetura.
 
-Essa estrutura é parecida com estrutura utilizadas em sistemas legado desenvolvidos com PHP puro com os quais já trabalhei.
+Essa estrutura é parecida com estruturas utilizadas em sistemas legado desenvolvidos com PHP puro com os quais já trabalhei.
 
 ## Objetivo
 
