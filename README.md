@@ -2,6 +2,8 @@
 
 Estrutura MVC base em PHP puro com autoload próprio, sem uso de frameworks nem Composer, desenvolvida com foco em estudo, organização de código e boas práticas de arquitetura.
 
+Essa estrutura é parecida com estrutura utilizadas em sistemas legado desenvolvidos com PHP puro com os quais já trabalhei.
+
 ## Objetivo
 
 Apesar de ser totalmente funcional, este projeto foi criado para fins de estudo, com o objetivo de praticar os fundamentos da arquitetura Model-View-Controller (MVC) em PHP — compreendendo desde o roteamento de URLs amigáveis via .htaccess e o carregamento automático de classes até a separação de responsabilidades entre camadas e a construção de interfaces responsivas com Bootstrap 5. 
