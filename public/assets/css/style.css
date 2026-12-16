@@ -1,0 +1,95 @@
+.navbar.menu-coral {
+    background-color: #FF6B57;
+    --bs-navbar-color: #FFFFFF;
+    --bs-navbar-hover-color: #FFF3B0;
+    --bs-navbar-active-color: #FFF3B0;
+    --bs-navbar-brand-color: #FFFFFF;
+    --bs-navbar-brand-hover-color: #FFF3B0;
+    --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.45);
+}
+
+.navbar.menu-coral > .container-sm {
+    background-color: #FF6B57;
+    background-clip: padding-box;   
+    border-left: calc(var(--bs-gutter-x) * .5) solid transparent;
+    border-right: calc(var(--bs-gutter-x) * .5) solid transparent;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    pointer-events: auto;
+}
+
+.menu-coral .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.offcanvas.drawer-marfim {
+    background-color: #FFFDF9;
+    color: #1E293B;
+    --bs-offcanvas-bg: #FFFDF9;
+    --bs-offcanvas-color: #1E293B;
+}
+
+.drawer-marfim .offcanvas-header {
+    background-color: #FF6B57;
+    color: #FFFFFF;
+}
+
+.drawer-marfim .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+.drawer-marfim .nav-link {
+    color: #1E293B;
+    font-weight: 500;
+}
+
+.drawer-marfim .nav-link:hover,
+.drawer-marfim .nav-link:focus,
+.drawer-marfim .nav-link.active {
+    color: #0EA5E9;
+}
+
+.drawer-marfim .dropdown-menu {
+    background-color: #FFFFFF;
+    border-color: rgba(15, 61, 94, 0.15);
+    --bs-dropdown-link-color: #1E293B;
+    --bs-dropdown-link-hover-color: #FFFFFF;
+    --bs-dropdown-link-hover-bg: #0EA5E9;
+    --bs-dropdown-link-active-color: #FFFFFF;
+    --bs-dropdown-link-active-bg: #0F3D5E;
+}
+
+.drawer-marfim .btn-busca {
+    color: #0F3D5E;
+    border-color: #0EA5E9;
+}
+
+.drawer-marfim .btn-busca:hover,
+.drawer-marfim .btn-busca:focus {
+    background-color: #0EA5E9;
+    border-color: #0EA5E9;
+    color: #FFFFFF;
+}
+
+.area-conteudo {
+    background-color: #FFFDF9;
+    color: #1E293B;
+    padding-top: calc(70px + 1.5rem);
+    padding-bottom: 1.5rem;
+}
+
+.area-rodape {
+    background-color: #0F3D5E;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+.area-rodape p {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.destaque{
+    color: #0EA5E9;
+}
