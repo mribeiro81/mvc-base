@@ -58,6 +58,8 @@ mvc-base/
         ├── js/
         │   └── scripts.js
         └── img/
+```
 
+## Banco de dados
 
 Ao clonar o projeto, utilize o arquivo /DataBase/mvc_base.sql para criar o banco de dados em sua máquina.
