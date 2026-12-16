@@ -49,6 +49,7 @@ mvc-base/
 │   └── UrlParser.php
 ├── DataBase/
 │   └── Conexao.php
+│   └── mvc_base.sql
 └── public/
     ├── index.php
     └── assets/
@@ -57,3 +58,6 @@ mvc-base/
         ├── js/
         │   └── scripts.js
         └── img/
+
+
+Ao clonar o projeto, utilize o arquivo /DataBase/mvc_base.sql para criar o banco de dados em sua máquina.
